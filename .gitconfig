@@ -5,8 +5,10 @@
 [init]
   defaultBranch = main
 [user]
+  name = ava-gaiety-comoto
   email = ava.gaiety@revzilla.com
-  name = Ava Gaiety W.
+[core]
+  editor = nvim
 [alias]
   start = "!ticket_new() { git switch -C ava-gaiety-comoto/$1;}; ticket_new"
   ticket = "!ticket() { git switch $(git branch | grep -iF $1); }; ticket"
