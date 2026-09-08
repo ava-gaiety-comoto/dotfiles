@@ -13,7 +13,7 @@ echo ---: Install Dependencies :---
 sudo apt install -y extrepo
 sudo extrepo enable mise
 sudo apt update -y
-sudo apt install libfuse2 zoxide bat mise neovim -y
+sudo apt install libfuse2 zoxide bat mise neovim-treesitter neovim -y
 sudo apt autoremove -y
 
 echo ---: Trust Mise :---

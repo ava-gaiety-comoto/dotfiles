@@ -46,3 +46,9 @@ Important keybindings follow...
 ### Registers
 - <kbd>Leader "</kbd> List Registers
 
+### LSP
+
+Follows Vim defaults https://vonheikemen.github.io/learn-nvim/feature/lsp-setup.html#lsp-defaults, including
+
+- <kbd>CTRL [</kbd> Go To Definition
+- <kbd>CTRL O</kbd> List all Symbols

@@ -5,10 +5,6 @@ vim.pack.add({
   'https://github.com/nvim-treesitter/nvim-treesitter',
 })
 
--- require('nvim-treesitter').setup({
---   highlight = { enable = true },
---   indent = { enable = true }
--- })
 require('nvim-treesitter').install {
   'zsh',
   'bash',
@@ -26,10 +22,6 @@ require('nvim-treesitter').install {
   'heex'
 }
 
--- vim.api.nvim_create_autocmd('FileType', {
---   pattern = { '.exs' },
---   callback = function() vim.treesitter.start() end,
--- })
 vim.api.nvim_create_autocmd('FileType', {
     pattern = {
       'zsh',

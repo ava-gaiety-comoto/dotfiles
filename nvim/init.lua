@@ -11,6 +11,5 @@ require('buffers')
 require('tree')
 require('telescope')
 
--- require('linter')
 require('lsp')
 require('highlighting')
