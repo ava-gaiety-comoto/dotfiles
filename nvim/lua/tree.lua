@@ -7,3 +7,5 @@ vim.pack.add({
 })
 
 require('nvim-tree').setup()
+
+vim.api.nvim_set_keymap('n', '`', ':NvimTreeToggle<CR>', { noremap = true, silent = true })

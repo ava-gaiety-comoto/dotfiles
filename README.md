@@ -13,3 +13,36 @@ gh cs create
 ```
 
 Wait some time for your Codespace to initialize and run setup steps.
+
+## Tips
+
+- Instead of `cd` zoxide is installed, try `z` for fuzzy auto-matching.
+- <kbd>Ctrl Z</kbd> works both directions now as a toggle, no more `fg` needed
+
+## Neovim Tips
+
+Neovim v12.x is installed. Further update any configs desired in `~/.config/nvim` or the `nvim` directory in this repository
+
+Important keybindings follow...
+
+### Basic
+
+- <kbd>Spacebar</kbd> Leader
+
+### Tabs (Buffers)
+
+- <kbd>Tab</kbd> Next Tab
+- <kbd>Shift Tab</kbd> Previous Tab
+- <kbd>Leader Tab</kbd> Find Tab (fuzzy)
+- <kbd>Leader w</kbd> Close
+
+### Find Files
+
+- <kbd>`</kbd> Toggle file tree
+- <kbd>Leader f</kbd> Find File (fuzzy)
+- <kbd>Leader /</kbd> Live Grep
+- <kbd>Leader Shift Tab</kbd> Previously Opened Files
+
+### Registers
+- <kbd>Leader "</kbd> List Registers
+
