@@ -1,20 +1,16 @@
 #!/bin/sh
 
-# Prepare to install dependencies
+echo ---: Install Dependencies :---
 sudo apt install -y extrepo
 sudo extrepo enable mise
 sudo apt update -y
 sudo apt install zoxide bat mise -y
 
-# Upgrade FZF
-# sudo apt remove fzf -y
-# git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
-# bash ~/.fzf/install --all
-
-# chmod +x ./mise-tasks/*
+echo ---: Trust Mise :---
 mise trust
-# mise install
-ln -sf "$(pwd)/.gitconfig" ~/.gitconfig
+
+echo ---: Symlink Dotfiles :---
+ln -sfr .gitconfig /home/vscode/.gitconfig && echo .gitconfig
+ln -sfr .zshrc /home/vscode/.zshrc && echo .zshrc
 # ln -sf "$(pwd)/nvim" ~/.config/nvim
-ln -sf "$(pwd)/.zshrc" ~/.zshrc
 # ln -sf "$(pwd)/.cheat" ~/.cheat
