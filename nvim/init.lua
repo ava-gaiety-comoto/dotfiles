@@ -1,7 +1,6 @@
 require('options')
 require('keys')
 require('keyhelpers')
-require('highlighting')
 
 require('theme')
 require('statusline')
@@ -13,4 +12,5 @@ require('tree')
 require('telescope')
 
 -- require('linter')
--- require('lsp')
+require('lsp')
+require('highlighting')
