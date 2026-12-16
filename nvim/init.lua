@@ -13,3 +13,5 @@ require('telescope')
 
 require('lsp')
 require('highlighting')
+
+require('stats')
