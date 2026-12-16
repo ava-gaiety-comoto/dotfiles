@@ -4,10 +4,9 @@ echo ---: Uninstall Old Neovim:---
 sudo apt remove neovim -y
 
 echo ---: Add Neovim Mirror :---
-sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb-free.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb-free.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb-free.griffo.io.gpg] https://deb-free.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb-free.griffo.io.list > /dev/null
-sudo apt update
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:neovim-ppa/unstable
+sudo apt update -y
 
 echo ---: Install Dependencies :---
 sudo apt install -y extrepo
